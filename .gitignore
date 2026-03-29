@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+ENV/
+
+# --- DATASET ---
+# Keep datasets on local machine or Google Drive
+dataset/
+data/
+raw_videos/
+
+# --- Model Weights ---
+# Keep trained models (large binary files) on local machine or Google Drive
+*.pth
+*.pt
+*.onnx
+*.h5
+
+# --- Training Results & Logs ---
+*_stats.json
+performance_comparison.png
+outputs/
+
+# --- IDEs and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
